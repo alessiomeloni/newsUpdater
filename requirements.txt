@@ -1,0 +1,5 @@
+requests
+emoji
+telepot
+urllib3
+unidecode
