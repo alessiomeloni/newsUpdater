@@ -1,5 +1,5 @@
 requests
-emoji
+emoji<2
 telepot
 urllib3
 unidecode
